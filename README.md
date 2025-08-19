@@ -15,7 +15,7 @@ It features a clean **dark-mode UI**, question timer, instant feedback, scoring 
 
 ---
 
-## Preview
+## 🌐 Preview
 👉 [Live Demo on GitHub](https://vedantm0re.github.io/IT-Quizz/)
 
 ---
