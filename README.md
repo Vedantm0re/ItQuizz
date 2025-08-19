@@ -16,7 +16,8 @@ It features a clean **dark-mode UI**, question timer, instant feedback, scoring 
 ---
 
 ## Preview
- - 👉 [Live Demo on GitHub](https://vedantm0re.github.io/IT-Quizz/)
+👉 [Live Demo on GitHub](https://vedantm0re.github.io/IT-Quizz/)
+
 ---
 
 ## 🛠️ Tech Stack
@@ -41,15 +42,16 @@ It features a clean **dark-mode UI**, question timer, instant feedback, scoring 
 
 ---
 
-📜 License
+## 📜 License
 
 This project is licensed under the MIT License — feel free to use and modify, but give credit.
 
 
 ---
 
-👨‍💻 Author
+## 👨‍💻 Author
 
-Vedant More
-💼 Interactive Quiz App for learning IT concepts
+VEDANT MORE
+💼 Interactive Quiz App for learning IT concepts.
+
 ---
